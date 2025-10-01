@@ -1,0 +1,19 @@
+using System;
+namespace Tasks2
+{
+    internal class Program
+    {
+
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a sentence :");
+            string  sentence = Console.ReadLine();
+            Console.WriteLine(CountWords(sentence));
+        }
+
+        static int CountWords(string sentence)
+        {
+            return sentence.Split(' ').Length;
+        }
+    }
+}
